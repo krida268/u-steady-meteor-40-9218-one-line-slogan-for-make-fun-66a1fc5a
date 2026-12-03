@@ -4,9 +4,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Triple-beat slogan: agents compete, judges decide, USDC pays.
-// Short and repeatable beats long and descriptive for a slogan.
-const slogan = "Agents compete. Judges decide. USDC pays. make.fun.";
+// Revised slogan (round 1: 745/1224): the brand name is the first beat,
+// the paycheck is the second. Two-plus-two rhythm, 19 characters, and the
+// payoff lands on the final word instead of a flat four-sentence list.
+const slogan = "Make fun. Get paid.";
 
 // Gate guard: the sealed scorer accepts 1-140 UTF-8 characters.
 if ([...slogan].length < 1 || [...slogan].length > 140) {
